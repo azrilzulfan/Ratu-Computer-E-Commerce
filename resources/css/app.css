@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-primary: #0095E6;
+    --color-primary-hover: #004C75;
+    --color-primary-soft: #2EB6FF;
+
+    --color-secondary: #EA0000;
+    --color-secondary-hover: #A30000;
+    --color-secondary-soft: #FF5C5C;
+
+    --color-tertiary: #6F4E79;
+    --color-tertiary-hover: #422E48;
+    --color-tertiary-soft: #A37FAD;
+}
+
+@layer utilities {
+    .bg-company {
+        background: linear-gradient(to bottom, #0095E6, #6F4E79, #EA0000);
+    }
+}
